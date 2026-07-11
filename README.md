@@ -10,10 +10,13 @@ Analytics Engineer focused on building reliable data pipelines and transforming 
 Python · SQL
 
 **Storage & Processing**
-PostgreSQL · Pandas · SQLAlchemy
+PostgreSQL · SQL Server · Pandas · SQLAlchemy
 
 **Visualization**
 Power BI
+
+**Systems & Tools**
+Linux
 
 ---
 
